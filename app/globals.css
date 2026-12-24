@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f7f8; color: #17202a; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 32px 16px; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 28px; }
+h2 { margin-bottom: 12px; font-size: 20px; }
+h3 { font-size: 17px; }
+.muted, .sources, .note { color: #566270; }
+.note, .sources, .message .muted, .tag { font-size: 14px; }
+.columns { display: grid; gap: 32px; margin-top: 24px; }
+.columns > section { min-width: 0; }
+@media (min-width: 860px) { .columns { grid-template-columns: 3fr 2fr; align-items: start; } }
+button { padding: 10px 18px; border: 0; border-radius: 8px; background: #17202a; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+[aria-live] { margin: 12px 0; }
+.cards { display: grid; gap: 12px; margin-top: 12px; }
+button.secondary { padding: 8px 12px; background: #fff; border: 1px solid #aab3bd; color: #17202a; }
+.card, .message, details { padding: 16px; background: #fff; border: 1px solid #dde2e7; border-radius: 8px; overflow-wrap: anywhere; }
+.card ul { margin: 8px 0 0; padding-left: 20px; }
+.why { margin-top: 8px; }
+.card .sources { margin: 12px 0 0; padding: 0; border: 0; }
+blockquote { margin: 8px 0 0; padding-left: 12px; border-left: 3px solid #dde2e7; color: #17202a; font-size: 15px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.actions select { width: auto; }
+.flag { width: fit-content; margin-bottom: 8px; padding: 2px 10px; border-radius: 6px; background: #fff0c9; color: #6b4a00; font-size: 14px; font-weight: 600; }
+.done { margin-top: 8px; color: #1c6b3a; font-weight: 600; }
+.rules { margin-top: 12px; }
+.rules ol { margin: 8px 0; padding-left: 20px; }
+.message, details { padding: 12px 16px; margin-bottom: 8px; }
+summary { font-weight: 600; cursor: pointer; }
+form { margin-top: 12px; display: grid; gap: 8px; }
+form button { justify-self: start; }
+label { font-weight: 600; }
+textarea, select { width: 100%; padding: 10px; border: 1px solid #aab3bd; border-radius: 8px; background: #fff; color: inherit; font: inherit; }
+textarea { resize: vertical; }
+.tag { margin-top: 4px; font-weight: 600; color: #566270; }
+.warn, .error { color: #a3200d; }
